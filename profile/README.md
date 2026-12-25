@@ -7,7 +7,7 @@
 ## 01 // Ontolojik Tanım
 ### Mühendis ve İnovatör
 
-42 İstanbul Freelance, teknoloji üretimini sadece bir **kariyer basamağı** olarak görmez.  
+42 İstanbul Yapay Zekâ Kulübü, teknoloji üretimini sadece bir **kariyer basamağı** olarak görmez.  
 Onu, insanın potansiyelini gerçekleştirdiği yaratıcı bir araç olarak konumlandırır.
 
 **Tez**  
@@ -25,7 +25,7 @@ Sadece **Senior Developer** değil,
 ## 02 // Yapısal Tanım
 ### Dinamik Ad-Hocracy
 
-42 İstanbul Freelance; statik tüzüklerin ve hiyerarşik koltukların olduğu hantal bir kurum değildir.  
+42 İstanbul Yapay Zekâ Kulübü; statik tüzüklerin ve hiyerarşik koltukların olduğu hantal bir kurum değildir.  
 Canlı, nefes alan ve duruma göre şekil değiştiren biyolojik bir ağdır.
 
 **Hiyerarşisiz İnisiyatif**  
